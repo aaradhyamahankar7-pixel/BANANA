@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🍌 Banana World</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#fff9e6;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(135deg,#ffd54f,#ffeb3b);
+    text-align:center;
+    padding:50px 20px;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+header p{
+    margin-top:10px;
+    font-size:1.2rem;
+}
+
+nav{
+    background:#fbc02d;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:15px;
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    text-decoration:none;
+    color:#222;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:white;
+}
+
+.hero{
+    text-align:center;
+    padding:70px 20px;
+}
+
+.hero h2{
+    font-size:2.5rem;
+}
+
+.hero p{
+    max-width:700px;
+    margin:20px auto;
+}
+
+button{
+    margin-top:25px;
+    padding:14px 30px;
+    border:none;
+    border-radius:30px;
+    background:#fbc02d;
+    font-size:18px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#f57f17;
+    color:white;
+    transform:scale(1.05);
+}
+
+.card{
+    width:85%;
+    max-width:900px;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.1);
+}
+
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    margin:40px;
+}
+
+.info-card{
+    background:white;
+    width:260px;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:0.3s;
+}
+
+.info-card:hover{
+    transform:translateY(-8px);
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+th,td{
+    border:1px solid #ddd;
+    padding:12px;
+    text-align:center;
+}
+
+th{
+    background:#fbc02d;
+}
+
+ul{
+    margin-top:15px;
+    padding-left:20px;
+}
+
+li{
+    margin:10px 0;
+}
+
+footer{
+    background:#fbc02d;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+    font-weight:bold;
+}
+
+@media(max-width:768px){
+    nav{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    header h1{
+        font-size:2.2rem;
+    }
+
+    .cards{
+        flex-direction:column;
+        align-items:center;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>🍌 Banana World</h1>
+    <p>The Sweetest Fruit on Earth!</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#facts">Facts</a>
+    <a href="#nutrition">Nutrition</a>
+    <a href="#fun">Fun Facts</a>
+</nav>
+
+<section class="hero">
+    <h2>Welcome to Banana World!</h2>
+    <p>Bananas are one of the world's most loved fruits. They are healthy, delicious, and full of energy!</p>
+    <button>🍌 Learn More</button>
+</section>
+
+<section id="about" class="card">
+    <h2>About Bananas</h2>
+    <p>
+        Bananas grow in tropical regions and are rich in potassium,
+        vitamin B6, and vitamin C. Surprisingly, bananas are actually berries!
+    </p>
+</section>
+
+<section id="facts" class="cards">
+    <div class="info-card">
+        <h3>🌍 Origin</h3>
+        <p>Bananas originated in Southeast Asia over 7,000 years ago.</p>
+    </div>
+
+    <div class="info-card">
+        <h3>⚡ Energy</h3>
+        <p>A perfect snack for athletes because they provide quick energy.</p>
+    </div>
+
+    <div class="info-card">
+        <h3>🍌 Popular</h3>
+        <p>More than 100 billion bananas are eaten every year worldwide.</p>
+    </div>
+</section>
+
+<section id="nutrition" class="card">
+    <h2>Nutrition</h2>
+
+    <table>
+        <tr>
+            <th>Nutrient</th>
+            <th>Amount</th>
+        </tr>
+        <tr>
+            <td>Calories</td>
+            <td>105</td>
+        </tr>
+        <tr>
+            <td>Carbohydrates</td>
+            <td>27g</td>
+        </tr>
+        <tr>
+            <td>Potassium</td>
+            <td>422mg</td>
+        </tr>
+        <tr>
+            <td>Fiber</td>
+            <td>3g</td>
+        </tr>
+    </table>
+</section>
+
+<section id="fun" class="card">
+    <h2>Fun Facts</h2>
+    <ul>
+        <li>🍌 Bananas float in water.</li>
+        <li>🍌 There are over 1,000 varieties of bananas.</li>
+        <li>🍌 Bananas naturally contain potassium.</li>
+        <li>🍌 They're one of the world's most popular fruits.</li>
+    </ul>
+</section>
+
+<footer>
+    🍌 Made with ❤️ for Banana Lovers | © 2026 Banana World
+</footer>
+
+</body>
+</html>
